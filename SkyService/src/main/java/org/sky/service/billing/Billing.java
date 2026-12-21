@@ -29,7 +29,7 @@ public class Billing {
     }
 
     public void registerSubscription(String email, Scooter sub, double balance) throws DuplicateSubscriptionException {
-        if (email == null || !email.matches("[^\s@]+@[^\s@]+\.[^\s@]+")) {
+        if (email == null || !email.matches("[^\\s@]+@[^\\s@]+\\.[^\\s@]+")) {
             throw new InvalidEmailException("Некорректный email");
         }
         if (sub == null || !Double.isFinite(balance) || balance < 0) {

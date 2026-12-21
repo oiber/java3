@@ -32,6 +32,7 @@ public abstract class Scooter {
         this.model = model;
         this.basePrice = basePrice;
         this.tariff = tariff;
+        this.appliedPromos = new ArrayList<>();
     }
 
     protected double getTariffMultiplier() {
