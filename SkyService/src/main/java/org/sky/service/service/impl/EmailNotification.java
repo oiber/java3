@@ -1,7 +1,12 @@
 package org.sky.service.service.impl;
+
+import lombok.extern.slf4j.Slf4j;
 import org.sky.service.service.NotificationService;
+
+@Slf4j
 public class EmailNotification implements NotificationService {
-    public void sendNotification(String message,String contact) {
-        System.out.println("Email [" + contact + "]: " + message);
+    @Override
+    public void sendNotification(String message, String contact) {
+        log.info("Email [{}]: {}", contact, message);
     }
 }
